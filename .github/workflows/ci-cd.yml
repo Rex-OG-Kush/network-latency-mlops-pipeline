@@ -27,7 +27,7 @@ jobs:
       - name: Train model & run Pytest suite
         run: |
           python -m src.train
-          pytest -v
+          python -m pytest -v
 
       - name: Verify Docker container build
         run: |
